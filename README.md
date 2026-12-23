@@ -23,9 +23,10 @@ O integrare pentru Home Assistant care conectează contul tău **Hidroelectrica 
 - **Consum** — Consum și cost pentru luna anterioară, medie lunară și vârf anual
 - **Istoric facturare** — Istoricul complet pentru anul curent și cel precedent, separat pe energie consumată și produsă
 - **Date contor** — Serie contor, cod POD, data ultimei citiri
+- **Grafic index** — Citirile anterioare din portal sunt importate în statisticile pe termen lung ([detalii](#grafic-cu-istoricul-indexului))
+- **Calendar** — Perioada în care poți transmite indexul ([detalii](#calendar-pentru-transmiterea-indexului))
 
 ### În curând
-- 📋 Grafice și statistici de consum
 - 📋 Alerte de plată prin notificări HA
 
 ---
